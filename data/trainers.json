@@ -1,0 +1,39 @@
+[
+  {
+    "id": "t1",
+    "initiales": "FN",
+    "nom": "Fatou Ndiaye",
+    "specialite": "Intelligence Artificielle & Data Science",
+    "statut": "disponible"
+  },
+  {
+    "id": "t2",
+    "initiales": "CB",
+    "nom": "Cheikh Ba",
+    "specialite": "Outils Microsoft 365 & Collaboration",
+    "statut": "disponible"
+  },
+  {
+    "id": "t3",
+    "initiales": "OK",
+    "nom": "Ousmane Kane",
+    "specialite": "Développement Python & Automatisation",
+    "statut": "bientot",
+    "prochaineDispo": "5 juin"
+  },
+  {
+    "id": "t4",
+    "initiales": "AD",
+    "nom": "Aïssatou Diop",
+    "specialite": "Cybersécurité & Conformité",
+    "statut": "occupe",
+    "prochaineDispo": "15 juin"
+  },
+  {
+    "id": "t5",
+    "initiales": "MS",
+    "nom": "Mamadou Sow",
+    "specialite": "Power BI & Visualisation de données",
+    "statut": "disponible"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "s1",
+    "date": 15,
+    "mois": "Mai",
+    "axe": "data",
+    "titre": "Introduction à l'IA générative",
+    "duree": "2h",
+    "format": "Présentiel",
+    "lieu": "Salle Teranga — Siège Sonatel",
+    "places": 5,
+    "placesMax": 20,
+    "formateur": "Fatou Ndiaye"
+  },
+  {
+    "id": "s2",
+    "date": 22,
+    "mois": "Mai",
+    "axe": "digital",
+    "titre": "Maîtriser Microsoft 365 au quotidien",
+    "duree": "3h",
+    "format": "Hybride",
+    "lieu": "Salle Lagon — Siège Sonatel",
+    "places": 12,
+    "placesMax": 30,
+    "formateur": "Cheikh Ba"
+  },
+  {
+    "id": "s3",
+    "date": 5,
+    "mois": "Juin",
+    "axe": "tech",
+    "titre": "Python pour non-développeurs",
+    "duree": "4h",
+    "format": "Présentiel",
+    "lieu": "Lab Digital — Tour Sonatel",
+    "places": 3,
+    "placesMax": 15,
+    "formateur": "Ousmane Kane"
+  },
+  {
+    "id": "s4",
+    "date": 12,
+    "mois": "Juin",
+    "axe": "data",
+    "titre": "Tableaux de bord Power BI",
+    "duree": "3h30",
+    "format": "Distanciel",
+    "lieu": "Teams",
+    "places": 18,
+    "placesMax": 25,
+    "formateur": "Mamadou Sow"
+  }
+]
